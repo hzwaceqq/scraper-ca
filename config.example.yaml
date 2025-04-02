@@ -1,0 +1,10 @@
+telegram:
+  api_id: 123456
+  api_hash: "your_api_hash"
+  bot_token: "bot:your_token"
+  trade_bots:
+    solana: "@TradeBot"
+    bsc: "@BSC_Trader"
+database:
+  path: "sources.db"
+debug: true
