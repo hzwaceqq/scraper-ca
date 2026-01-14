@@ -56,5 +56,3 @@ debug: true
 ```
 
 ##
-
-[@whywace](https://t.me/whywace)
